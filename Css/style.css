@@ -1,0 +1,1557 @@
+
+/* Main Style */
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 95%;
+  margin: auto;
+}
+
+img {
+  width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+  direction: rtl;
+}
+
+body {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+}
+
+/* Side Bar */
+
+.parent-content {
+  display: grid;
+  grid-template-areas: "main";
+  grid-template-columns: repeat(1, 1fr);
+}
+
+.side-bar {
+  grid-area: side;
+  width: fit-content;
+  display: none;
+}
+
+.side-bar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.side-bar::-webkit-scrollbar-thumb {
+  background-color: #eee;
+  border-radius: 20px;
+}
+
+.side-bar::-webkit-scrollbar-thumb:hover {
+  background-color: #555;
+}
+
+.side-bar .logo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-right: 5px;
+}
+
+.side-bar .logo .icon-logo,
+.manage-money-section .logo-content .logo-right .icon-logo {
+  background-color: #2556f5;
+  padding: 10px 5px;
+  border-radius: 12px;
+  box-shadow: 0 5px 5px -2px #2b7fff;
+  margin-right: 5px;
+}
+
+.side-bar .logo .icon-logo i,
+.manage-money-section .logo-content .logo-right .icon-logo i {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  color: rgb(255, 255, 255);
+}
+
+.side-bar .logo .title-logo {
+  display: none;
+}
+
+.links-side {
+  padding: 0 15px 0 0;
+}
+
+.links-side ul li {
+  margin-block: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  color: #58595c;
+  width: fit-content;
+}
+
+.links-side ul li:first-child {
+  border-radius: 13px;
+  background-color: #eff6ff;
+  border: 2px solid #c6daf5;
+  color: #155dfc;
+}
+
+.links-side ul li:hover {
+  border-radius: 13px;
+  background-color: #eff6ff;
+}
+
+.links-side ul li i {
+  padding-block: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.links-side ul li span {
+  display: none;
+}
+
+.side-bar .quick-action h3 {
+  display: none;
+}
+
+.side-bar .quick-action .btns-quick-action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.side-bar .quick-action .btns-quick-action button {
+  display: flex;
+  align-items: center;
+  padding: 10px 5px;
+  width: 80%;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 21px;
+  color: #374151;
+  margin-block: 10px;
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  outline: none;
+}
+
+.side-bar .quick-action .btns-quick-action button span {
+  display: none;
+}
+
+.side-bar .quick-action .btns-quick-action button:hover {
+  background-color: #fafafa;
+  border-radius: 13px;
+  transform: translateX(3px);
+}
+
+.side-bar .quick-action .btns-quick-action button .action-icon {
+  padding: 10px;
+  border-radius: 10px;
+  margin-left: 5px;
+}
+
+.bg-blue {
+  color: #155dfc;
+  background-color: #dbe8fc;
+}
+
+.bg-green {
+  color: #00a63e;
+  background-color: #d5f3e1;
+}
+
+.bg-purple {
+  color: purple;
+  background-color: #eedffc;
+}
+
+.bg-red {
+  color: #f54a00;
+  background-color: #fbe4d4;
+}
+
+/* information for client */
+
+.content-section {
+  grid-area: main;
+  padding-block: 20px;
+  background-color: #f9fafb;
+}
+
+.manage-money-section .logo-content {
+  display: grid;
+  background-color: #fafcfe;
+  grid-template-columns: repeat(1, 1fr);
+  align-items: center;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  padding: 10px;
+  gap: 10px;
+}
+
+.manage-money-section .logo-content .logo-right {
+  grid-column: 1 / 2;
+  grid-row: 1 / 2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.manage-money-section .logo-content .logo-right .icon-logo i {
+  font-size: 18px;
+}
+
+.manage-money-section .logo-content .logo-person-left {
+  grid-column: 1 / 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.manage-money-section .logo-content .logo-person-left .person {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  background-color: #ffffff;
+  padding: 5px 8px;
+  border-radius: 20px;
+  border: 2px solid #eee;
+  box-shadow: 0 3px 3px #eee;
+  transition: 0.3s;
+}
+
+.manage-money-section .logo-content .logo-person-left .person:hover {
+  box-shadow: 0 7px 7px #eee;
+}
+
+.manage-money-section .logo-content .logo-person-left .person .person-logo img {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+
+.manage-money-section .logo-content .logo-right .icon-logo {
+  padding: 10px;
+}
+
+.manage-money-section .logo-content .logo-right .title-logo h1 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  color: oklch(0.21 0.034 264.665);
+}
+
+.manage-money-section .logo-content .logo-right .title-logo span {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: oklch(0.446 0.03 256.802);
+}
+
+.manage-money-section .logo-content .logo-right .active {
+  display: none;
+}
+
+.manage-money-section .logo-content .logo-person-left .icon-search,
+.manage-money-section .logo-content .logo-person-left .icon-bell {
+  padding: 7px 8px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 24px;
+  color: oklch(0.446 0.03 256.802);
+  border: 2px solid #eee;
+  border-radius: 12px;
+  background-color: #f8f8f8;
+  transition: 0.2s;
+  position: relative;
+}
+
+.manage-money-section .logo-content .logo-person-left .icon-bell::before {
+  position: absolute;
+  content: "2";
+  top: -10px;
+  right: -5px;
+  background-color: red;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 14px;
+}
+
+.manage-money-section .logo-content .logo-person-left .icon-search:hover,
+.manage-money-section .logo-content .logo-person-left .icon-bell:hover {
+  background-color: #f3f4f6;
+}
+
+.manage-money-section
+  .logo-content
+  .logo-person-left
+  .person-title
+  p:first-child {
+  display: none;
+}
+
+.manage-money-section
+  .logo-content
+  .logo-person-left
+  .person-title
+  p:last-child {
+  display: none;
+}
+
+.manage-money-section .logo-content .active {
+  background-color: #f0fdf4;
+  margin-block: 15px;
+  padding-block: 5px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: 2px solid #d5fde1;
+}
+
+.manage-money-section .logo-content .active span {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  color: oklch(0.527 0.154 150.069);
+}
+
+.manage-money-section .logo-content .active .icon-active {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: green;
+}
+
+/* financial-summary */
+
+.manage-money-section .financial-summary {
+  margin-block: 10px;
+  display: flex;
+  justify-content: space-around;
+  padding-block: 20px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.manage-money-section .financial-summary .summary-card {
+  flex-basis: 100%;
+  background-color: #ffffff;
+  gap: 20px;
+  padding: 20px 15px;
+  border: 2px solid #eee;
+  border-radius: 15px;
+  margin-block: 10px;
+}
+
+.manage-money-section .financial-summary .summary-card > span {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: oklch(0.551 0.027 264.364);
+  padding-bottom: 10px;
+  display: block;
+}
+
+.manage-money-section .financial-summary .summary-card p {
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 36px;
+  color: oklch(0.21 0.034 264.665);
+  padding-bottom: 10px;
+}
+
+.manage-money-section .financial-summary .summary-card .percentage {
+  color: #00a63e;
+}
+
+.manage-money-section .financial-summary .summary-card .percentage.txt-e7000b {
+  color: #e7000b;
+}
+
+/* Dashboard and activity Section */
+
+/* Mobile First */
+
+.dashboard-content {
+  gap: 10px;
+  align-items: start;
+  display: grid;
+  grid-template-columns: 1fr;
+
+  grid-template-areas:
+    "activity"
+    "transactions"
+    "bill"
+    "budget"
+    "expenses"
+    "account"
+    "payment";
+
+  justify-content: start;
+}
+
+.dashboard-content .modern-activities {
+  background-color: #ffffff;
+  grid-area: activity;
+  padding: 15px 10px;
+  border-radius: 20px;
+  border: 2px solid #eee;
+}
+
+.dashboard-content .modern-activities h3 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: oklch(0.21 0.034 264.665);
+  padding-bottom: 10px;
+}
+
+.dashboard-content .modern-activities .activity-cards {
+  position: relative;
+}
+
+.dashboard-content .modern-activities .activity-cards::before {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 2px;
+  background-color: #eee;
+  left: 0;
+  bottom: -25px;
+}
+
+.dashboard-content .modern-activities .activity-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-block: 10px;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.dashboard-content .modern-activities .activity-card.bg-EFF6FF {
+  background-color: #eff6ff;
+  border-left: 5px solid #155dfc;
+}
+
+.dashboard-content .modern-activities .activity-card .type-card {
+  position: absolute;
+  left: 20px;
+}
+
+.dashboard-content .modern-activities .activity-card.bg-EFF6FF .type-card span,
+.dashboard-content .modern-activities .activity-card.bg-green .type-card span {
+  color: #155dfc;
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.dashboard-content .modern-activities .activity-card.bg-green .type-card span {
+  color: #00a63e;
+}
+
+.dashboard-content .modern-activities .activity-card.bg-green {
+  background-color: #f0fdf4;
+  border-left: 5px solid #00a63e;
+}
+
+.dashboard-content .modern-activities .activity-card .card-icon-add,
+.dashboard-content .modern-activities .activity-card .card-icon-visa {
+  background-color: #dbeafe;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #155dfc;
+}
+
+.dashboard-content .modern-activities .activity-card .card-icon-visa {
+  color: #00a63e;
+}
+
+.dashboard-content .modern-activities .activity-card .title-card span {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  color: oklch(0.21 0.034 264.665);
+}
+
+.dashboard-content .modern-activities .activity-card .title-card p {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: oklch(0.446 0.03 256.802);
+  padding-block: 10px;
+}
+
+.dashboard-content .modern-activities .activity-card .title-card small {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: oklch(0.551 0.027 264.364);
+}
+
+.dashboard-content .modern-activities button {
+  display: block;
+  margin-top: 40px;
+  padding: 5px;
+  width: 100%;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: oklch(0.546 0.245 262.881);
+}
+
+/* Transactions Section */
+
+.recent-transactions {
+  grid-area: transactions;
+  background-color: #fff;
+  padding: 15px 10px;
+  border: 2px solid #eee;
+  border-radius: 20px;
+  overflow-y: hidden;
+}
+
+.recent-transactions .transaction-title,
+.dashboard-content .monthly-bills .bills-title,
+.dashboard-content .budget .budget-title,
+.dashboard-content .income .income-title,
+.dashboard-content .summary-account .account-title,
+.dashboard-content .payment .payment-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 10px;
+  padding-inline: 10px;
+}
+
+.recent-transactions .transaction-title h3,
+.dashboard-content .monthly-bills .bills-title h3,
+.dashboard-content .budget .budget-title h3,
+.dashboard-content .income .income-title h3,
+.dashboard-content .summary-account .account-title h3,
+.dashboard-content .payment .payment-title h3 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: oklch(0.21 0.034 264.665);
+}
+
+.recent-transactions .transaction-title button,
+.dashboard-content .monthly-bills .bills-title button,
+.dashboard-content .budget .budget-title button,
+.dashboard-content .income .income-title button,
+.dashboard-content .summary-account .account-title button,
+.dashboard-content .payment .payment-title button {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  position: relative;
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  color: oklch(50.213% 0.01222 261.818);
+  cursor: pointer;
+}
+
+.recent-transactions .transaction-title button::before,
+.dashboard-content .monthly-bills .bills-title button::before,
+.dashboard-content .budget .budget-title button::before,
+.dashboard-content .income .income-title button::before,
+.dashboard-content .summary-account .account-title button::before,
+.dashboard-content .payment .payment-title button::before {
+  position: absolute;
+  content: ">";
+  left: -10px;
+  top: 0;
+}
+
+.recent-transactions table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.recent-transactions .table {
+  padding-inline: 5px;
+  padding-block: 20px;
+  overflow-x: auto;
+  min-width: 600px;
+}
+
+.recent-transactions table tbody img {
+  width: 40px;
+  border-radius: 50%;
+}
+
+.recent-transactions table tbody tr td {
+  padding-block: 15px;
+  border-bottom: 2px solid #eee;
+  width: calc(70% / 4);
+}
+
+.recent-transactions table tbody tr td:nth-child(1) {
+  width: 30%;
+}
+
+.recent-transactions table tbody tr td .flex-person i {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #ffedd4;
+  color: #f54a00;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.recent-transactions table tbody tr td .flex-person {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.recent-transactions table tbody tr td .flex-person .person-table-title h4 {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  color: oklch(0.21 0.034 264.665);
+}
+
+.recent-transactions table tbody tr td .flex-person .person-table-title span {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: oklch(0.551 0.027 264.364);
+}
+
+.recent-transactions table tbody tr td .flex-person .amazon-icon,
+.recent-transactions table tbody tr td .icon-table.amazon-icon {
+  color: #155dfc;
+  background-color: #dbeafe;
+}
+
+.recent-transactions table tbody tr td .flex-person .icon-shell,
+.recent-transactions table tbody tr td .icon-table.icon-shell {
+  color: #e7000b;
+  background-color: #ffe2e2;
+}
+
+.recent-transactions table tbody tr td .flex-person .icon-netflix {
+  color: #7363f8;
+  background-color: #e0e7ff;
+}
+
+.recent-transactions table tbody tr td .flex-person .icon-fitlife {
+  color: #33acc9;
+  background-color: #cefafe;
+}
+
+.recent-transactions table tbody tr td .icon-table {
+  width: fit-content;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  border-radius: 20px;
+}
+
+.recent-transactions table tbody tr .date {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: oklch(0.446 0.03 256.802);
+}
+
+.recent-transactions table tbody tr td .condition,
+.recent-transactions table tbody tr td .condition-special {
+  background-color: #f0fdf4;
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  color: oklch(0.448 0.119 151.328);
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.recent-transactions table tbody tr td .condition-special {
+  background-color: #fef9c2;
+  color: #a7696b;
+}
+
+.recent-transactions table tbody tr td:last-child {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.recent-transactions table tbody tr:last-child td {
+  border: none;
+}
+
+.recent-transactions table tr {
+  padding-block: 10px;
+}
+
+.txt-purple {
+  background-color: #f3e8ff;
+  color: #934dc6;
+}
+
+.recent-transactions table thead tr td {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: oklch(0.373 0.034 259.733);
+}
+
+/* bills section */
+
+.dashboard-content .monthly-bills {
+  grid-area: bill;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  padding: 5px 20px;
+  border: 2px solid #eee;
+  border-radius: 20px;
+}
+
+.dashboard-content .monthly-bills .bills-title {
+  padding-inline: 0;
+}
+
+.dashboard-content .monthly-bills .total-bills {
+  text-align: center;
+  padding-block: 10px;
+}
+
+.dashboard-content .monthly-bills .total-bills p {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 36px;
+  color: oklch(0.21 0.034 264.665);
+}
+
+.dashboard-content .monthly-bills .total-bills span {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: oklch(0.551 0.027 264.364);
+}
+
+.dashboard-content .monthly-bills .bills-summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  text-align: center;
+  gap: 10px;
+  padding-bottom: 20px;
+}
+
+.dashboard-content .monthly-bills .bills-summary .card-bill {
+  width: calc((100% - 20px) / 2);
+  background-color: #f9fafb;
+  padding-block: 10px;
+  border-radius: 12px;
+  border: 2px solid #eee;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.dashboard-content .monthly-bills .bills-summary .card-bill .icon-bill {
+  width: fit-content;
+  margin: auto;
+  padding: 8px;
+  border-radius: 15px;
+}
+
+.bill-wifi {
+  background-color: #dbeafe;
+  color: #155dfc;
+}
+
+.bill-electronic {
+  background-color: #fef9c2;
+  color: #d08700;
+}
+
+.phone {
+  background-color: #dbfce7;
+  color: #00a63e;
+}
+.netflix {
+  background-color: #ffe2e2;
+  color: #ed3840;
+}
+
+.dashboard-content .monthly-bills .bills-summary .card-bill span {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: oklch(0.551 0.027 264.364);
+}
+
+.dashboard-content .monthly-bills .bills-summary .card-bill p {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: oklch(0.21 0.034 264.665);
+}
+
+.dashboard-content .monthly-bills .bills-summary .card-bill strong {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #fb2c36;
+}
+
+/* budget section */
+
+.dashboard-content .budget {
+  grid-area: budget;
+  background-color: #fff;
+  border: 2px solid #eee;
+  border-radius: 15px;
+  padding: 15px;
+}
+
+.dashboard-content .budget .budget-total-exchange {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Mobile First */
+
+.dashboard-content .budget .budget-total-exchange .flex-budget {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-block: 5px;
+}
+
+.dashboard-content .budget .budget-total-exchange .budget-item-special,
+.dashboard-content .budget .budget-total-exchange .budget-item {
+  background-color: #eff5ff;
+  padding: 5px 10px;
+  border: 2px solid #eee;
+  border-radius: 15px;
+}
+
+.dashboard-content .budget .budget-total-exchange .budget-item-special h4 {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: oklch(0.546 0.245 262.881);
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item-special
+  .total-budget
+  strong {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  color: oklch(0.379 0.146 265.522);
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item-special
+  .budget-residual {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item-special
+  .budget-residual
+  span {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: oklch(0.551 0.027 264.364);
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item-special
+  .budget-residual
+  strong {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  color: oklch(0.627 0.194 149.214);
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item-special
+  .summary-budget {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 10px;
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item-special
+  .summary-budget {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: oklch(0.446 0.03 256.802);
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item-special
+  .percentage-line,
+.budget-total-exchange .budget-item .percentage-line {
+  width: 100%;
+  height: 8px;
+  background-color: #eee;
+  border-radius: 20px;
+  position: relative;
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item-special
+  .percentage-line::before,
+.budget-total-exchange .budget-item .percentage-line::before {
+  position: absolute;
+  content: "";
+  width: 82.5%;
+  height: 100%;
+  right: 0;
+  top: 0;
+  background-color: #4773ff;
+  border-radius: inherit;
+}
+
+.dashboard-content .budget .budget-total-exchange .budget-item {
+  background-color: rgba(249, 250, 251, 0.502);
+  transition: 0.3s;
+}
+
+.dashboard-content .budget .budget-total-exchange .budget-item:hover {
+  background-color: #f5f6f8;
+  box-shadow: 0 8px 8px #eee;
+}
+
+.dashboard-content .budget .budget-total-exchange .budget-item .total-budget {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-block: 10px;
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item
+  .total-budget
+  .icon-entertainment {
+  background-color: #ffedd4;
+  color: oklch(0.646 0.222 41.116);
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item
+  .total-budget
+  .total-right {
+  padding: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  border-radius: 12px;
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item
+  .total-budget
+  .total-left
+  h4 {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: oklch(0.21 0.034 264.665);
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item
+  .total-budget
+  .total-left
+  strong {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: oklch(0.551 0.027 264.364);
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item
+  .budget-residual {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding-bottom: 15px;
+  gap: 5px;
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item
+  .budget-residual
+  span {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: oklch(0.21 0.034 264.665);
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item
+  .budget-residual
+  strong {
+  padding: 8px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  color: rgb(22, 101, 52);
+}
+
+.budget-total-exchange .budget-item .percentage-line.entertaiment::before {
+  background-color: #ff6900;
+  width: 50%;
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item
+  .total-budget
+  .icon-bills {
+  background-color: #fee2e2;
+  color: #ed3f47;
+}
+
+.budget-total-exchange .budget-item .percentage-line.bills::before {
+  background-color: #fb2c36;
+  width: 100%;
+}
+
+.budget-total-exchange .budget-item .budget-residual strong.icon-bills {
+  color: #b25f3a;
+  background-color: #fee2e2;
+}
+
+.budget-total-exchange .budget-item .percentage-line.care::before {
+  background-color: #f6339a;
+  width: 80%;
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item
+  .total-budget
+  .icon-care {
+  background-color: #fce7f3;
+  color: #f6339a;
+}
+
+.budget-total-exchange .budget-item .budget-residual strong.icon-care {
+  color: rgb(146, 64, 14);
+  background-color: #fef3c7;
+}
+
+.budget-total-exchange .budget-item .percentage-line.house::before {
+  background-color: #00c950;
+  width: 96%;
+}
+
+.dashboard-content
+  .budget
+  .budget-total-exchange
+  .budget-item
+  .total-budget
+  .icon-house {
+  background-color: #dcfce7;
+  color: #00a63e;
+}
+
+.budget-total-exchange .budget-item .budget-residual strong.icon-house {
+  color: #00a63e;
+  background-color: #dcfce7;
+}
+
+/* Income Section */
+
+.dashboard-content .income {
+  grid-area: expenses;
+  background-color: #fff;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  padding: 15px 20px;
+}
+
+.dashboard-content .income .color-income-expenses {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.dashboard-content .income .color-income-expenses > div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding-bottom: 15px;
+}
+
+.dashboard-content .income .color-income-expenses .income-color .green-income,
+.dashboard-content
+  .income
+  .color-income-expenses
+  .expenses-color
+  .red-expenses {
+  width: 15px;
+  height: 15px;
+  background-color: #10b981;
+  border-radius: 3px;
+}
+
+.dashboard-content
+  .income
+  .color-income-expenses
+  .expenses-color
+  .red-expenses {
+  background-color: #ef4444;
+}
+
+.dashboard-content .income .color-income-expenses div span {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  color: rgb(100, 116, 139);
+}
+
+.dashboard-content .income .weeks {
+  padding-top: 50px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.dashboard-content .income .weeks .expenses-and-income {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+}
+
+.dashboard-content .income .weeks .expenses-and-income .income-percentage,
+.dashboard-content .income .weeks .expenses-and-income .expenses-percentage {
+  background-color: #3fc69a;
+  width: 20px;
+  height: 150px;
+  transition: opacity 0.3s;
+  border-radius: 3px;
+}
+
+.dashboard-content .income .weeks .expenses-and-income .income-percentage:hover,
+.dashboard-content
+  .income
+  .weeks
+  .expenses-and-income
+  .expenses-percentage:hover {
+  opacity: 0.6;
+}
+
+.dashboard-content .income .weeks .expenses-and-income .expenses-percentage {
+  background-color: #f26969;
+  height: 75px;
+}
+
+.dashboard-content
+  .income
+  .weeks
+  .week-two
+  .expenses-and-income
+  .income-percentage {
+  height: 180px;
+}
+
+.dashboard-content
+  .income
+  .weeks
+  .week-two
+  .expenses-and-income
+  .expenses-percentage {
+  height: 90px;
+}
+
+.dashboard-content
+  .income
+  .weeks
+  .week-three
+  .expenses-and-income
+  .expenses-percentage {
+  height: 65px;
+}
+
+.dashboard-content
+  .income
+  .weeks
+  .week-two
+  .expenses-and-income
+  .income-percentage {
+  height: 130px;
+}
+
+.dashboard-content .income .weeks .week-content p {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  color: rgb(100, 116, 139);
+}
+
+/* Summary Account Section  */
+
+.summary-account {
+  grid-area: account;
+  background-color: #fff;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  padding: 20px 15px;
+}
+
+.summary-account .account-type-visa  {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.summary-account .account-type-visa .account-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 10px;
+  margin-block: 10px;
+  background-color: #f9fafb;
+  gap: 15px;
+  border-radius: 12px;
+}
+
+.summary-account .account-type-visa .account-item .icon-visa {
+  padding: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  border-radius: 12px;
+}
+
+.summary-account .account-type-visa .account-item .icon-visa.visa-blue {
+  background-color: #dbeafe;
+  color: #155dfc;
+}
+
+.summary-account .account-type-visa .account-item .icon-visa.visa-green {
+  background-color: #dbfce7;
+  color: #00a63e;
+}
+
+.summary-account .account-type-visa .account-item .icon-visa.visa-purple {
+  background-color: #f3e8ff;
+  color: #9810fa;
+}
+
+.summary-account .account-type-visa .account-item h4 {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: oklch(0.21 0.034 264.665);
+}
+
+.summary-account .account-type-visa .account-item p {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: oklch(0.551 0.027 264.364);
+}
+
+.summary-account .account-type-visa .account-item span {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: oklch(0.21 0.034 264.665);
+}
+
+/* payment Section */
+
+.payment {
+  grid-area: payment;
+  background-color: #fff;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.cards-payment {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.cards-payment .card-item {
+  position: relative;
+  height: 200px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.5s;
+  transform-style: preserve-3d;
+}
+
+.cards-payment .card-item > div {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.cards-payment .card-item .card-face {
+  background-color: #372aac;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.cards-payment .card-item .card-face .shape-visa {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 10px;
+}
+
+.cards-payment .card-item .card-face .shape-visa .square-visa {
+  width: 50px;
+  height: 30px;
+  background-color: rgba(255, 255, 255, 20%);
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cards-payment .card-item .card-face .shape-visa .square-visa .inner-visa {
+  background-color: rgba(255, 255, 255, 40%);
+  width: 25px;
+  height: 20px;
+  border-radius: 5px;
+}
+
+.cards-payment .card-item .card-face .shape-visa .icon-card {
+  color: white;
+  font-size: 25px;
+}
+
+.cards-payment .card-item .card-face .number-visa {
+  padding-block: 10px;
+}
+
+.cards-payment .card-item .card-face .number-visa p {
+  font-family:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  color: rgb(255, 255, 255);
+}
+
+.cards-payment .card-item .card-face .flex-card-person {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cards-payment .card-item .card-face .flex-card-person .name-card p,
+.cards-payment .card-item .card-face .flex-card-person .end-date p {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: oklch(0.932 0.032 255.585);
+}
+
+.cards-payment .card-item .card-face .flex-card-person .name-card span,
+.cards-payment .card-item .card-face .flex-card-person .end-date span {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: rgb(255, 255, 255);
+}
+
+.cards-payment .card-item .card-face.special-card::before {
+  position: absolute;
+  content: "أساسية";
+  top: 10px;
+  left: 10px;
+  background-color: #5348b7;
+  color: white;
+  font-size: 11.52px;
+  font-weight: 700;
+  line-height: 17.28px;
+  padding: 5px;
+  border-radius: 12px;
+}
+
+.cards-payment .card-item .card-back {
+  background-color: #0d1422;
+  transform: rotatey(180deg);
+}
+
+.cards-payment .card-item .card-back {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cards-payment .card-item .card-back .color-card {
+  width: 100%;
+  height: 100px;
+  background-color: #202020;
+  margin-block: 10px;
+  padding: 10px;
+}
+
+.cards-payment .card-item .card-back .signature-card p {
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 15px;
+  color: rgba(255, 255, 255, 0.48);
+}
+
+.cards-payment .card-item .card-back .signature-number {
+  display: flex;
+  align-items: center;
+  background-color: #f2f5f8;
+  padding: 5px;
+  margin-block: 5px;
+  justify-content: flex-end;
+  border-radius: 5px;
+}
+
+.cards-payment .card-item .card-back .signature-number .hidden-num {
+  width: 100%;
+  background-color: #d2d6d8;
+  height: 10px;
+}
+
+.cards-payment .card-item .card-back .signature-number span {
+  font-family: monospace;
+  font-size: 14.4px;
+  font-weight: 700;
+  line-height: 21.6px;
+  color: rgba(0, 0, 0, 0.85);
+}
+
+.cards-payment .card-item .card-back .cvv {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.cards-payment .card-item .card-back .cvv span {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 16px;
+  color: oklch(0.872 0.01 258.338);
+}
+
+.cards-payment .card-item .card-back .cvv strong {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  color: rgb(17, 24, 39);
+  background-color: #ffffff;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.cards-payment .card-item:hover {
+  transform: rotateY(-180deg);
+}

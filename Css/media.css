@@ -1,0 +1,340 @@
+/* sm */
+@media (min-width: 567px) {
+}
+
+/* md */
+@media (min-width: 768px) {
+  .parent-content {
+    height: 100vh;
+    overflow: hidden;
+  }
+  .side-bar {
+    height: 100vh;
+    overflow-y: auto;
+    position: sticky;
+    top: 0;
+    align-self: start;
+    display: block;
+  }
+  .content-section {
+    height: 100vh;
+    overflow-y: auto;
+  }
+  .manage-money-section .logo-content {
+    grid-template-columns: repeat(10, 1fr);
+  }
+  .manage-money-section .logo-content .logo-right {
+    grid-column: 1 / 6;
+  }
+  .manage-money-section .logo-content .logo-person-left {
+    grid-column: 8 / 11;
+    justify-content: flex-end;
+  }
+  .manage-money-section
+    .logo-content
+    .logo-person-left
+    .person
+    .person-logo
+    img {
+    border-radius: 20px;
+  }
+  .manage-money-section .logo-content .logo-right .active {
+    background-color: #defce7;
+    padding: 5px 15px;
+    border-radius: 12px;
+    border: 2px solid #d1fcde;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .manage-money-section .logo-content .logo-right .active .icon-active {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: green;
+  }
+  .manage-money-section .logo-content .logo-right .active span {
+    /* font-size: 14px; */
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 20px;
+    color: oklch(0.527 0.154 150.069);
+  }
+  .manage-money-section
+    .logo-content
+    .logo-person-left
+    .person-title
+    p:first-child {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    color: oklch(0.21 0.034 264.665);
+  }
+  .manage-money-section .logo-content .active {
+    display: none;
+  }
+  .parent-content {
+    grid-template-areas: "side main main main main main main main main main main main main main";
+    grid-template-columns: repeat(14, 1fr);
+  }
+  .manage-money-section .logo-content .logo-person-left .btns-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .manage-money-section .financial-summary .summary-card {
+    flex-basis: calc((100% - 40px) / 3);
+  }
+  .manage-money-section .financial-summary .summary-card {
+    padding: 30px 20px;
+  }
+  .dashboard-content {
+    grid-template-columns: 2fr;
+    grid-template-areas:
+      "activity expenses"
+      "transactions transactions"
+      "bill account"
+      "budget payment";
+    align-items: stretch;
+  }
+  .dashboard-content .budget .budget-total-exchange {
+    gap: 20px;
+  }
+}
+
+/* lg */
+@media (min-width: 992px) {
+  .manage-money-section
+    .logo-content
+    .logo-person-left
+    .person-title
+    p:last-child {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    color: oklch(0.551 0.027 264.364);
+  }
+  .manage-money-section .financial-summary .summary-card p {
+    font-size: 36px;
+    line-height: 40px;
+  }
+}
+
+/* xl */
+@media (min-width: 1200px) {
+  .side-bar .logo {
+    padding: 10px 20px;
+  }
+  .side-bar .logo .icon-logo {
+    padding: 10px 15px;
+    margin-right: 0;
+  }
+  .links-side ul li i {
+    font-size: 18px;
+    padding-block: 0;
+    padding-left: 25px;
+  }
+  .side-bar .quick-action {
+    margin-right: 20px;
+  }
+  .side-bar .logo .title-logo {
+    display: block;
+  }
+
+  .side-bar .logo .title-logo h1 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    color: oklch(0.21 0.034 264.665);
+  }
+  .side-bar .logo .title-logo span {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: oklch(0.446 0.03 256.802);
+  }
+
+  .links-side ul li {
+    display: flex;
+    align-items: center;
+    width: auto;
+    padding: 15px 20px;
+  }
+  .links-side ul li span {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    padding-left: 25px;
+  }
+  .side-bar .quick-action h3 {
+    display: block;
+    padding-block: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: oklch(0.373 0.034 259.733);
+  }
+  .side-bar .quick-action .btns-quick-action button span {
+    display: block;
+  }
+  .side-bar .quick-action .btns-quick-action button {
+    padding: 10px 15px 10px 0;
+  }
+  .side-bar .quick-action .btns-quick-action button .action-icon {
+    margin-left: 10px;
+  }
+  .links-side {
+    padding: 10px 20px;
+  }
+  .parent-content {
+    grid-template-areas: "side side main main main main main main main main main main main";
+    grid-template-columns: repeat(13, 1fr);
+  }
+  .content-section {
+    padding-block: 30px;
+  }
+  .manage-money-section .logo-content {
+    padding: 20px;
+  }
+  .manage-money-section .logo-content .logo-right {
+    gap: 15px;
+  }
+  .manage-money-section .logo-content .logo-person-left .person {
+    padding: 5px 20px;
+  }
+  .manage-money-section
+    .logo-content
+    .logo-person-left
+    .person
+    .person-logo
+    img {
+    width: 50px;
+    height: 50px;
+  }
+  .manage-money-section .logo-content .logo-right .icon-logo {
+    padding: 15px;
+  }
+  .manage-money-section .logo-content .logo-right .title-logo h1 {
+    font-size: 36px;
+    line-height: 40px;
+  }
+  .manage-money-section .logo-content .logo-right .title-logo span {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .manage-money-section .logo-content .logo-person-left .icon-search,
+  .manage-money-section .logo-content .logo-person-left .icon-bell {
+    padding: 7px 10px;
+    font-size: 16px;
+  }
+  .manage-money-section .logo-content .logo-person-left .icon-bell::before {
+    width: 20px;
+    height: 20px;
+  }
+  .dashboard-content {
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-areas:
+      "activity activity activity activity transactions transactions transactions transactions transactions transactions transactions transactions"
+      "activity activity activity activity transactions transactions transactions transactions transactions transactions transactions transactions"
+      "bill bill bill bill transactions transactions transactions transactions transactions transactions transactions transactions"
+      "bill bill bill bill transactions transactions transactions transactions transactions transactions transactions transactions"
+      "budget budget budget budget expenses expenses expenses expenses payment payment payment payment"
+      "budget budget budget budget expenses expenses expenses expenses payment payment payment payment"
+      "budget budget budget budget account account account account payment payment payment payment"
+      "budget budget budget budget account account account account payment payment payment payment";
+    align-items: start;
+  }
+  .dashboard-content .modern-activities {
+    padding: 20px 15px;
+  }
+  .dashboard-content .modern-activities h3 {
+    font-size: 18px;
+    line-height: 28px;
+    padding-bottom: 15px;
+  }
+  .dashboard-content .modern-activities .activity-card {
+    margin-block: 15px;
+    padding: 15px;
+  }
+  .dashboard-content .modern-activities button {
+    padding: 10px;
+  }
+  .recent-transactions {
+    padding: 20px 15px;
+  }
+  .recent-transactions .transaction-title,
+  .dashboard-content .monthly-bills .bills-title,
+  .dashboard-content .budget .budget-title,
+  .dashboard-content .income .income-title,
+  .dashboard-content .summary-account .account-title,
+  .dashboard-content .payment .payment-title {
+    padding-block: 15px;
+  }
+  .recent-transactions .transaction-title h3,
+  .dashboard-content .monthly-bills .bills-title h3,
+  .dashboard-content .budget .budget-title h3,
+  .dashboard-content .income .income-title h3,
+  .dashboard-content .summary-account .account-title h3,
+  .dashboard-content .payment .payment-title h3 {
+    font-size: 18px;
+    line-height: 28px;
+  }
+  .recent-transactions .transaction-title button,
+  .dashboard-content .monthly-bills .bills-title button,
+  .dashboard-content .budget .budget-title button,
+  .dashboard-content .income .income-title button,
+  .dashboard-content .summary-account .account-title button,
+  .dashboard-content .payment .payment-title button {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .recent-transactions .table {
+    padding-inline: 10px;
+    padding-block: 32px;
+  }
+  .recent-transactions table tbody img {
+    width: 50px;
+  }
+  .recent-transactions table tbody tr td .flex-person i {
+    width: 50px;
+    height: 50px;
+  }
+  .recent-transactions table tbody tr td .flex-person .person-table-title h4 {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .recent-transactions table tbody tr .date {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .recent-transactions table tbody tr td:last-child {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .dashboard-content .monthly-bills .bills-summary .card-bill .icon-bill {
+    padding: 10px;
+  }
+  .dashboard-content .budget .budget-total-exchange .flex-budget {
+    display: block;
+    margin-block: 0;
+  }
+  .dashboard-content .budget .budget-total-exchange .budget-item-special,
+  .dashboard-content .budget .budget-total-exchange .budget-item {
+    padding: 15px;
+  }
+  .dashboard-content .income {
+    padding: 25px 20px;
+  }
+  .summary-account {
+    grid-row: 7 / 8;
+    padding: 25px 15px;
+  }
+}
+
+/* xxl */
+@media (min-width: 1400px) {
+}
